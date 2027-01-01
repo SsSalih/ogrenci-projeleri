@@ -1,0 +1,45 @@
+﻿@using MasaLand.Data
+@model List<Product>
+
+
+
+<body>
+   <header>
+         @await Html.PartialAsync("Partials/Site/_Menu", ViewData["Categoies"]) 
+   </header>
+    <main>
+
+        @await Component.InvokeAsync("Slider")
+
+        <section>
+            <div class="container mt-3">
+
+                @await Html.PartialAsync("~/Views/FavoriteProduct/Index.cshtml")
+
+            </div>
+        </section>
+
+        <div class="product">
+
+             @await Html.PartialAsync("~/Views/Panzer/Index.cshtml") 
+
+        </div>
+
+        <div class="calculated">
+
+             @await Html.PartialAsync("~/Views/Calculated/Index.cshtml")  
+
+        </div>
+
+        <div class="Categories mt-5">
+
+             @await Html.PartialAsync("~/Views/Categories/Index.cshtml") 
+
+        </div>
+
+       
+    </main>
+</body>
+
+
+

@@ -1,0 +1,112 @@
+﻿
+
+<div class="py-5">
+    <div class="card pb-5">
+        <div class="card-header panzer pb-3">
+            <!-- Üstteki Butonlar -->
+            <div class="d-flex justify-content-center text-center m-0 ">
+                <button id="btn-new" class="me-2 product-category-btn ">
+                    <span class="hover-underline-animation "> En Çok Satanlar</span>
+                    <svg>
+                        <path></path>
+                    </svg>
+                </button>
+
+                <button id="btn-best" class="product-category-btn btn btn-outline-primary">
+                    <span class="hover-underline-animation"> Kampanyalı Ürünler </span>
+                    <svg>
+                        <path></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Slider Okları -->
+        <div class="d-flex justify-content-between align-items-center m-3 movebtn">
+            <button id="prevBtn" class="btn-arrow btn-arrow-left">
+                &laquo;
+            </button>
+            <button id="nextBtn" class="btn-arrow btn-arrow-right">
+                &raquo;
+            </button>
+        </div>
+
+        <!-- Ürün Kartları: Yeni Ürünler -->
+        <div id="new-products" class="product-section p-3">
+            <div class="row card-group-page active">
+                <!-- 1. Sayfa -->
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün 1</h5>
+                            <p class="card-text">Yeni ürün açıklaması 1</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün 2</h5>
+                            <p class="card-text">Yeni ürün açıklaması 2</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün 3</h5>
+                            <p class="card-text">Yeni ürün açıklaması 3</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün 4</h5>
+                            <p class="card-text">Yeni ürün açıklaması 4</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row card-group-page">
+                <!-- 2. Sayfa -->
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün 5</h5>
+                            <p class="card-text">Yeni ürün açıklaması 5</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Diğer 3 ürün -->
+                <!-- ... -->
+
+            </div>
+        </div>
+
+        <!-- Ürün Kartları: En Çok Satanlar -->
+        <div id="best-sellers" class="product-section d-none">
+            <div class="row card-group-page active">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="/img/ata.jpg" class="card-img-top" alt="Ürün A1" />
+                        <div class="card-body">
+                            <h5 class="card-title">Ürün A1</h5>
+                            <p class="card-text">Çok satan ürün açıklaması</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Diğer 3 ürün -->
+                <!-- ... -->
+            </div>
+        </div>
+        <span id="pageInfo" class="page-number"><strong> 1 / X </strong></span>
+    </div>
+</div>
+</div>

@@ -1,0 +1,26 @@
+﻿@using MasaLand.Data
+
+@model List<Category>
+
+
+<nav class="navbar navbar-dark  navbar-expand-lg">
+    <div class="container">
+        <button type="button"
+                class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav">
+                @foreach (var item in Model)
+                {
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="/product" asp-action="@item.CategoryName" asp-route-id="@item.CategoryId">@item.CategoryName</a>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+</nav>
+   

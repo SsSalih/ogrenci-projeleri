@@ -1,0 +1,77 @@
+﻿@using MasaLand.Models.FavoriteProduct
+@model List<FavoriProductModel>;
+
+
+<h1>Favori Ürünler</h1>
+
+<div class="contain">
+    <div class="card">
+        <div class="card-title"><h2 class="p-3">Favori Ürünler</h2></div>
+
+        <div class="card-body">
+            <div class="row">
+                <!-- Sol resim -->
+                <div class="col-4">
+                    <div class="left-section">
+                        <a href="#" target="_blank">
+                            <img src="/img/ata.jpg"
+                                 alt="Sabit Resim"
+                                 class="fixed-image img-fluid"
+                                 id="fixedImage" />
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sağ kartlar -->
+                <div class="col-8">
+                    <div class="row">
+                        @if(Model != null && Model.Any())
+                        {
+                          @foreach (var item in Model)
+                          {
+                            <div class="col-md-4 mb-4">
+                                <div class="card h-100">
+                                    @if(!string.IsNullOrEmpty(item.ImageUrl))
+                                    {
+                                            <img src="/img/@item.ImageUrl" class="card-img-top" alt="Ürün Resmi" />
+                                        }
+                                        else
+                                        {
+                                            <img src="/img/@item.ImageUrl" class="card-img-top" alt="Ürün Resmi" />
+
+                                        }
+
+                                    <div class="card-body">
+                                        <h5 class="card-title">@item.Name</h5>
+                                            @if (!string.IsNullOrEmpty(item.Description))
+                                            {
+                                                
+                                            <p class="card-text"> @item.Description </p>
+                                            }
+                                            <p class="card-text"><strong>Fiyat:</strong> @item.Price.ToString("C")</p>
+                                            @if (item.Category != null)
+                                            {
+                                                <p class="card-text"><small class="text-muted">Kategori: @item.Category.CategoryName</small></p>
+                                            }
+                                            <a href="#" class="btn btn-primary">Detaylar</a> @* Ürün detay sayfasına link olabilir *@
+                                    </div>
+                                </div>
+                            </div>
+
+                          }
+                        }
+
+                        else
+                        {
+                            <div class="col-12">
+                                <p>Gösterilecek favori ürün bulunmamaktadır.</p>
+                            </div>
+                        }
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

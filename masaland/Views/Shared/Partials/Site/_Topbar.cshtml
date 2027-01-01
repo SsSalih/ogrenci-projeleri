@@ -1,0 +1,52 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+    <section class="top-bar m-3">
+        <div class="container">
+            <div class="row gy-2 align-items-center">
+                <div class="col-lg-2 col-sm-4 col-4">
+                    <a href="#" class="navbar-brand"><i class="fa-solid fa-leaf"></i>MasaLand</a>
+                </div>
+
+                <div class="col-lg-5 col-sm-8 col-8 order-lg-last">
+                    <div class="text-end">
+                        <a asp-controller="Account"
+                           asp-action="login"
+                           class="btn btn-light">
+                            <i class="fa-solid fa-right-to-bracket"></i>
+                            <span class="ms-2 d-none d-sm-inline-block">Giriş</span>
+                        </a>
+
+                        <a asp-controller="Account"
+                           asp-action="create"
+                           class="btn btn-light">
+                            <i class="fa-solid fa-user-plus"></i>
+                            <span class="ms-1 d-none d-sm-inline-block">üye ol</span>
+                        </a>
+
+                        <a asp-controller="Cart" asp-action="Index" class="btn btn-light">
+                            <i class="fa fa-shopping-cart"></i>
+                            <span class="ms-1 d-none d-sm-inline-block">Sepetim</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <form asp-controller="Urun" asp-action="List" method="get">
+                        <div class="input-group">
+                            <input name="q" type="text" placeholder="Anahtar kelime"
+                                   class="form-control rounded-start-5" ">
+                            <button type="submit" class="btn btn-primary rounded-end-5">
+                                <i class="fa fa-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   

@@ -1,0 +1,37 @@
+﻿@using KafeProject.Models.Table
+
+@{
+    Layout = "~/Views/Shared/Partials/_SiteLayout.cshtml";
+}
+@model List<ResultTable>
+
+<div class="container mt-4">
+    <h2 class="mb-3">Menü</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Id</th>
+                <th>Table number</th>
+                <th>Kapasite</th>
+                <th>Durum</th>
+            </tr>
+        </thead>
+        
+
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.TableNumber</td>
+                    <td>@item.Capacity</td>
+                    <td>@(item.IsActive ? "Aktif" : "Dolu")</td>
+                </tr>
+        }
+    </tbody>
+</table>
+
+       
+</div>

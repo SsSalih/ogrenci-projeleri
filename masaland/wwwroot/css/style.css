@@ -1,0 +1,838 @@
+﻿/** renkler*/
+
+:root {
+    --bs-primary: red;
+    --bs-secondary: #3ae374;
+    --bs-thirty: #ffb8b8;
+    --bs-danger: #ffcccc;
+    --bs-dark: #7158e2;
+    --bs-bold: #001925;
+}
+
+.btn {
+    color: white !important;
+    border: none;
+    background-color: var(--bs-primary) !important;
+    ;
+}
+
+    .btn:hover {
+        color: white !important;
+        border: none;
+        background-color: var(--bs-bold) !important;
+        ;
+    }
+
+html {
+    overflow-x: hidden; /* Yatay scroll bar'ı gizler */
+    box-sizing: inherit; /* Tüm elemanlar ve sözde elemanlar da aynı kutulama modelini miras alır */
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto; /* Oranlarını korur */
+    display: block; /* Varsa fazladan boşlukları kaldırır */
+}
+
+/*var(--bs-primary) !important;*/
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bs-dark) !important;
+    ;
+}
+
+.card {
+    background-color: var(--bs-danger) !important;
+}
+
+.navbar {
+    background-color: var(--bs-danger) !important;
+}
+
+footer {
+    background-color: var(--bs-danger) !important;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+
+main {
+    flex: 1;
+}
+
+
+
+/* Sosyal medya butonları stilleri */
+.socialContainer {
+    width: 52px;
+    height: 52px;
+    background-color: rgb(44, 44, 44);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition-duration: 0.3s;
+    text-decoration: none;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.containerOne:hover {
+    background-color: var(--bs-danger) !important;
+    ;
+    transition-duration: 0.3s;
+}
+
+.containerTwo:hover {
+    background-color: var(--bs-danger) !important;
+    ;
+    transition-duration: 0.3s;
+}
+
+.containerThree:hover {
+    background-color: var(--bs-danger) !important;
+    ;
+    transition-duration: 0.3s;
+}
+
+.containerFour:hover {
+    background-color: var(--bs-danger) !important;
+    ;
+    transition-duration: 0.3s;
+}
+
+.socialContainer:active {
+    transform: scale(0.9);
+    transition-duration: 0.3s;
+}
+
+.socialSvg {
+    width: 17px;
+}
+
+    .socialSvg path {
+        fill: rgb(255, 255, 255);
+    }
+
+.socialContainer:hover .socialSvg {
+    animation: slide-in-top 0.3s both;
+}
+
+@keyframes slide-in-top {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.slider {
+    height: 100vh;
+}
+
+.left-section {
+    width: 100%;
+    max-width: 9rem;
+}
+
+.card-group-page {
+
+    display: none !important;
+}
+
+    .card-group-page.active {
+        display: flex !important;
+        flex-wrap: wrap;
+    }
+
+.page-number {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    font-weight:1200;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.movebtn {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/** kılavuz çizgileri satrt*/
+
+/* .card-header {
+  border: 2px solid red;
+}
+.card-body {
+  border: 2px solid blue;
+}
+.product-section {
+  border: 2px solid green;
+  min-height: 400px;
+}
+.row {
+  border: 2px solid orange;
+} */
+
+/** kılavuz çizgileri satrt*/
+
+/* ekleme */
+
+.product-section.d-none {
+    display: none !important;
+}
+
+.btn-arrow {
+    color: transparent;
+    display: block;
+    margin: 2rem;
+    position: relative;
+    top: 65px;
+    width: 2rem;
+    height: 2rem;
+    background-color: var(--bs-dark) !important;
+    transition: all 150ms ease-out;
+    &::before, &::after
+
+{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--bs-secondary) !important;
+    ;
+    transition: all 150ms ease-out;
+}
+
+&::before {
+    width: 75%;
+    height: 25%;
+}
+
+&::after {
+    width: 25%;
+    height: 75%;
+}
+
+&:hover,
+&:focus {
+    background-color: var(--bs-bold) !important;
+    &::before, &::after
+
+{
+    background-color: var(--bs-danger) !important;
+    ;
+}
+
+}
+
+&.btn-arrow-left,
+&.btn-arrow-right {
+    &::before, &::after
+
+{
+    top: 12.5%;
+    left: 12.5%;
+}
+
+}
+
+&.btn-arrow-left {
+    transform: rotate(-45deg);
+}
+
+&.btn-arrow-right {
+    transform: rotate(135deg);
+}
+
+}
+
+/** From Uiverse.io by alexmaracinaru */
+.btn-arrow {
+    color: transparent;
+    display: block;
+    margin: 2rem;
+    position: relative;
+    top: 65px;
+    width: 2rem;
+    height: 2rem;
+    background-color: rgba(0, 0, 0, 0.05);
+    transition: all 150ms ease-out;
+    border: none;
+    z-index: 1; /* Düşük z-index */
+}
+
+    .btn-arrow::before,
+    .btn-arrow::after {
+        content: "";
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: var(--bs-primary) !important;
+        ;
+        transition: all 150ms ease-out;
+    }
+
+    .btn-arrow::before {
+        width: 75%;
+        height: 25%;
+    }
+
+    .btn-arrow::after {
+        width: 25%;
+        height: 75%;
+    }
+
+    .btn-arrow:hover,
+    .btn-arrow:focus {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+        .btn-arrow:hover::before,
+        .btn-arrow:hover::after,
+        .btn-arrow:focus::before,
+        .btn-arrow:focus::after {
+            background-color: #404040;
+        }
+
+    .btn-arrow.btn-arrow-left::before,
+    .btn-arrow.btn-arrow-left::after,
+    .btn-arrow.btn-arrow-right::before,
+    .btn-arrow.btn-arrow-right::after {
+        top: 12.5%;
+        left: 12.5%;
+    }
+
+    .btn-arrow.btn-arrow-left {
+        transform: rotate(-45deg);
+    }
+
+    .btn-arrow.btn-arrow-right {
+        transform: rotate(135deg);
+    }
+
+/* Card header'a yüksek z-index verin */
+.card-header {
+    position: relative;
+    z-index: 10; /* Yüksek z-index */
+}
+
+/* Sadece ürün kategori butonları için özel stiller */
+.product-category-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 15; /* En yüksek z-index */
+    width: fit-content; /* İçeriğe tam uygun */
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+
+    .product-category-btn span {
+        padding-bottom: 7px;
+        letter-spacing: 4px;
+        font-size: 14px;
+        padding-right: 15px;
+        text-transform: uppercase;
+    }
+
+    .product-category-btn svg {
+        width: 12px; /* Daha küçük SVG */
+        height: 12px;
+        transform: translateX(-3px);
+        transition: all 0.3s ease;
+        vertical-align: middle; /** Yazı ile hizala */
+    }
+
+    .product-category-btn:hover svg {
+        transform: translateX(0);
+    }
+
+    .product-category-btn:active svg {
+        transform: scale(0.9);
+    }
+
+    .product-category-btn .hover-underline-animation {
+        position: relative;
+        color: black;
+        padding-bottom: 20px;
+    }
+
+        .product-category-btn .hover-underline-animation:after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--bs-primary) !important;
+            ;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+
+    .product-category-btn:hover .hover-underline-animation:after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+    }
+
+/* Slider konteynerini daha iyi organize edin */
+.movebtn {
+    position: absolute;
+    top: 180px;
+    z-index: 5;
+}
+
+.cta span {
+    padding-bottom: 7px;
+    letter-spacing: 4px;
+    font-size: 14px;
+    padding-right: 15px;
+    text-transform: uppercase;
+}
+
+.panzer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+    .panzer .d-flex {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0px; /* Butonlar arası boşluk */
+        flex-wrap: wrap; /* Mobilde alt satıra geçsin */
+    }
+
+svg {
+    height: 50px;
+}
+
+.cta {
+    transform: translateX(-8px);
+    transition: all 0.3s ease;
+}
+
+    .cta:hover {
+        transform: translateX(0);
+    }
+
+    .cta:active {
+        transform: scale(0.9);
+    }
+
+.hover-underline-animation {
+    position: relative;
+    color: black;
+    padding-bottom: 20px;
+}
+
+    .hover-underline-animation:after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        transform: scaleX(0);
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: var(--bs-secondary) !important;
+        ;
+        transform-origin: bottom right;
+        transition: transform 0.25s ease-out;
+    }
+
+.cta:hover .hover-underline-animation:after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/** konteiner başlangıç*/
+
+/* From Uiverse.io by Prakhar227 */
+.orange {
+    color: var(--bs-primary) !important;
+}
+
+.form-container {
+    max-width: 700px;
+    margin: 30px;
+    background-color: var(--bs-secondary) !important;
+    padding: 30px;
+    border-left: 5px solid var(--bs-secondary) !important;
+    clip-path: polygon( 0 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100% );
+}
+
+.heading {
+    display: block;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.c1 {
+    display: block;
+    color: var(--bs-thirty) !important;
+    ;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.c2 {
+    display: block;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.form-container .form .input {
+    color: var(--bs-thirty) !important;
+    ;
+    width: 100%;
+    background-color: var(--bs-primary) !important;
+    ;
+    border: none;
+    outline: none;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+    border-left: 1px solid transparent;
+}
+
+    .form-container .form .input:focus {
+        border-left: 5px solid var(--bs-dark) !important;
+        ;
+    }
+
+.form-container .form .textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bs-primary) !important;
+    ;
+    color: var(--bs-primary) !important;
+    ;
+    font-weight: bold;
+    resize: none;
+    max-height: 150px;
+    margin-bottom: 20px;
+    border-left: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+    .form-container .form .textarea:focus {
+        border-left: 5px solid var(--bs-primary) !important;
+        ;
+    }
+
+.form-container .form .button-container {
+    display: flex;
+    gap: 10px;
+}
+
+    .form-container .form .button-container .send-button {
+        flex-basis: 70%;
+        background: var(--bs-dark) !important;
+        ;
+        padding: 10px;
+        color: var(--bs-primary) !important;
+        ;
+        text-align: center;
+        font-weight: bold;
+        border: 1px solid transparent;
+        transition: all 0.2s ease-in-out;
+    }
+
+        .form-container .form .button-container .send-button:hover {
+            background: var(--bs-bold) !important;
+            ;
+            border: none;
+            color: var(--bs-primary) !important;
+            ;
+        }
+
+    .form-container .form .button-container .reset-button-container {
+        filter: drop-shadow(1px 1px 0px )var(--bs-dark) !important;
+        ;
+        flex-basis: 30%;
+    }
+
+.reset-button {
+    width: 100%;
+}
+
+.form-container .form .button-container .reset-button-container .reset-button {
+    position: relative;
+    text-align: center;
+    padding: 10px;
+    color: var(--bs-primary) !important;
+    ;
+    font-weight: bold;
+    background: var(--bs-bold) !important;
+    ;
+    clip-path: polygon( 0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100% );
+    transition: all 0.2s ease-in-out;
+}
+
+    .form-container
+    .form
+    .button-container
+    .reset-button-container
+    .reset-button:hover {
+        background: var(--bs-dark) !important;
+        ;
+        color: var(--bs-thirty) !important;
+        ;
+    }
+
+.Price {
+    color: wheat;
+}
+
+/** footer card */
+
+/* From Uiverse.io by vinodjangid07 */
+.card {
+    height: 100%;
+    box-shadow: 0 2px 8px var(--bs-primary) !important;
+    ;
+    transition: transform 0.2s;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-nav {
+    min-width: 100px;
+}
+
+.page-info {
+    font-weight: 500;
+    color: var(--bs-primary) !important;
+    ;
+}
+
+/* for all social containers*/
+.socialContainer {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition-duration: 0.3s;
+}
+/* instagram*/
+.containerOne:hover {
+    background-color: var(--bs-secondary) !important;
+    ;
+    transition-duration: 0.3s;
+}
+/* twitter*/
+.containerTwo:hover {
+    background-color: var(--bs-bold) !important;
+    ;
+    transition-duration: 0.3s;
+}
+/* linkdin*/
+.containerThree:hover {
+    background-color: var(--bs-secondary) !important;
+    ;
+    transition-duration: 0.3s;
+}
+/* Whatsapp*/
+.containerFour:hover {
+    background-color: var(--bs-secondary) !important;
+    ;
+    transition-duration: 0.3s;
+}
+
+.socialContainer:active {
+    transform: scale(0.9);
+    transition-duration: 0.3s;
+}
+
+.socialSvg {
+    width: 17px;
+}
+
+    .socialSvg path {
+        fill: var(--bs-thirty) !important;
+        ;
+    }
+
+.socialContainer:hover .socialSvg {
+    animation: slide-in-top 0.3s both;
+}
+
+@keyframes slide-in-top {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/** cart*/
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Sepet container'ı için özel stil */
+.basket-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Kart gölgeleri */
+.table-card,
+.summary-card {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table-card {
+    background: white;
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    position: sticky;
+    top: 20px;
+    background: white;
+}
+
+/* Tablo başlıkları */
+.table thead th {
+    background: var(--bs-primary) !important;
+    ;
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 15px 8px;
+}
+
+/* Tablo satırları */
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+    .table tbody tr:hover {
+        background-color: var(--bs-bold) !important;
+        ;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+/* Select kutusu stil */
+.custom-select {
+    border-radius: 8px;
+    border: 2px solid var(--bs-primary) !important;
+    ;
+    transition: all 0.3s ease;
+}
+
+    .custom-select:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+
+/* Promosyon kodu kartı */
+.promo-card .card-header {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+
+/* Özet listesi */
+.summary-list .list-group-item {
+    border: none;
+    border-bottom: 1px solid #e9ecef;
+    padding: 15px 20px;
+}
+
+    .summary-list .list-group-item:last-child {
+        border-bottom: none;
+        background: linear-gradient(135deg, #007bff, #0056b3);
+        color: white;
+        font-weight: bold;
+    }
+
+/* Buton stilleri */
+.btn-complete {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+    .btn-complete:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(220, 53, 69, 0.3);
+    }
+
+/* Responsive düzenlemeler */
+@media (max-width: 768px) {
+    .basket-container {
+        padding: 15px !important;
+    }
+
+    .summary-card {
+        position: relative;
+        top: 0;
+        margin-top: 30px;
+    }
+}
